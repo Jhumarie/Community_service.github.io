@@ -1,0 +1,285 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+section{
+    height: 100vh;
+    display: flex;
+}
+
+section nav{
+    height: 100%;
+    width: 20%;
+    background-color: rgba(4, 136, 189, 0.733);
+}
+
+nav .logo{
+    display: flex;  
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem 1rem;
+}
+
+.logo img{
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 50%;
+    padding: 0.7rem;
+}
+
+section .container-section{
+    height: fit-content;
+    width: 100%;
+}
+
+.container-section .header{
+    height: 8%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.3rem 3rem 1rem 2rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.452);
+}
+
+.header h1{
+    font-family: verdana;
+    font-size: clamp(0.8rem, 3vw, 1.5rem);  
+}
+
+.header a{
+    text-decoration: none;
+    color: #ffffff;
+    font-size: clamp(0.6rem, 3vw, 0.9rem);
+    background-color: black;
+    padding: 0.5rem 0.9rem;
+    font-size: verdana;
+    border-radius: 4px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.header a:active{
+    background-color: white;
+    color: black;
+}
+
+.nav-links{
+    border-top: 1px solid rgba(0, 0, 0, 0.452);
+    height: fit-content;
+    padding: 2rem 0;
+}
+
+.nav-links ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}   
+
+ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 1.2rem;
+    padding: 0.8rem 1rem;
+    display: block;
+    width: 100%;
+}
+
+ul li{
+    padding: 0.4rem 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+ul li:hover{
+    background-color: rgba(0, 0, 0, 0.123);
+    border-radius: 5px;
+}
+
+ul li img{
+    height: 30px;
+}
+
+.container-body{
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container-body .body-title{
+    margin-top: 2.5rem;
+    padding: 1rem;
+    text-align: center;
+    font-family: verdana;
+}
+
+.container-body .notification-display{
+    padding: 2.6rem 1rem;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    margin-top: 3rem;
+    border: 1px solid rgba(0, 0, 0, 0.178);
+    background-color:   rgb(163, 225, 253);
+    border-radius: 5px;
+}
+
+.notification-display .notification-box{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 5px;
+    height: 80%;
+}
+
+.notification-display p{
+    font-family: verdana;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.664);
+}
+
+.notification-display .incident-display{
+    display: flex;
+    align-items: center;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.281);
+    padding: 0.3rem 1rem;
+    justify-content: space-around;
+    width: 90%;
+    border-radius: 7px;
+    border: 1px solid rgba(0, 0, 0, 0.253);
+    background-color: white;
+}
+
+.incident-display h1{
+    font-family: verdana;
+    font-size: clamp(0.5rem, 4vw, 1.4rem);
+    text-align: center;
+    color: rgba(0, 0, 0, 0.637);
+}
+
+.incident-display a{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.171);
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    padding: 0.5rem 1.4rem;
+    border-radius: 5px;
+    background-color: rgb(255, 190, 190);
+    font-size: 0.8rem;
+}
+
+.burger-menu{
+    display: none;
+}
+
+nav h1{
+    display: none;
+}
+
+@media(max-width: 700px){
+    
+    section nav{
+        height: 100%;
+        width: 100%;
+        background-color: rgb(7, 161, 223);
+        position: absolute;
+        display: none;
+        transition: 0.5s;
+    }
+
+    section nav.active{
+        display: block;
+    }
+
+    nav h1{
+        display: block;
+        color: rgb(0, 0, 0);
+        font-weight: bold;
+        position: absolute;
+        right: 0;
+        padding: 0.7rem 1rem;
+        cursor: pointer;
+        font-size: 1.7rem;
+    }
+
+    nav .logo{
+        padding: 1rem 0rem;
+    }
+
+    .logo img{
+        padding: 0.2rem;
+        height: 130px;
+        width: 130px;
+    }
+
+    .burger-menu{
+        display: block;
+    }
+
+    .container-section .header{
+        height: 11%;
+        justify-content: center;
+        padding: 1rem;
+        gap: 0.8rem;
+    }
+
+    .header a{
+        font-weight: none;
+        padding: 0.5rem 0.5rem;
+    }
+
+    .header h1{
+        margin-top: 0.5rem;
+        text-align: center;
+    }
+
+    .container-body{
+        line-height: 0rem;
+        display: flex;
+        }
+
+    .container-body .body-title{
+        margin-top: 1.6rem;
+        padding: 0rem;
+    }
+
+    .container-body .notification-display{
+        padding: 2rem 1rem; 
+        gap: 2rem;
+        margin-top: 1rem;
+        border-radius: 5px;
+    }
+
+    .notification-display .notification-box{
+        gap: 0.4rem;
+    }
+
+    .notification-display .incident-display{
+        display: flex;
+        flex-direction: column;
+        padding: 0.7rem 0.5rem;
+        border-radius: 5px;
+        gap: 0.4rem;
+    }
+
+    .incident-display img{
+        height: 35px;
+    }
+
+    .incident-display a{
+        padding: 1rem 1.4rem;
+        border-radius: 3px;
+    }
+}
